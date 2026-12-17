@@ -1,0 +1,8 @@
+Model,Selected Features,Threshold,Accuracy,Precision,Recall (Sensitivity),Specificity,F1-Score,F2-Score,ROC-AUC,Average Precision,True Negatives,False Positives,False Negatives,True Positives,Training Time (s),GWO Time (s),Total Time (s)
+Logistic Regression,40,0.75,0.9429,0.0424,0.1894,0.9515,0.0693,0.1119,0.6768,0.0275,11057,564,107,25,0.665,0.0,0.665
+Decision Tree,40,0.88,0.9261,0.075,0.4924,0.931,0.1301,0.233,0.7124,0.043,10819,802,67,65,0.6736,0.0,0.6736
+Random Forest (All Features),40,0.12,0.8744,0.0391,0.4318,0.8794,0.0717,0.1435,0.8059,0.0411,10220,1401,75,57,7.5106,0.0,7.5106
+GWO + Random Forest,11,0.51,0.8428,0.0327,0.4545,0.8473,0.061,0.127,0.7198,0.0349,9846,1775,72,60,24.8958,255.204,280.0998
+Balanced Bagged RF (All Features),40,0.32,0.8609,0.0454,0.5682,0.8642,0.084,0.1719,0.8271,0.0764,10043,1578,57,75,14.6425,0.0,14.6425
+HistGradientBoosting (All Features),40,0.42,0.9309,0.043,0.2424,0.9387,0.0731,0.1258,0.7478,0.033,10909,712,100,32,29.3899,0.0,29.3899
+Extra Trees (All Features),40,0.19,0.4302,0.0126,0.6439,0.4278,0.0248,0.0585,0.5908,0.015,4971,6650,47,85,5.9396,0.0,5.9396

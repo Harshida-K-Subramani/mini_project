@@ -1,0 +1,2 @@
+total_psv_files_discovered,patients_loaded,septic_patients,non_septic_patients,raw_records,duplicates_removed,post_onset_records_dropped,pre_onset_records_retained,positive_records,negative_records,positive_record_rate_pct,prediction_horizon_hours
+1999,1999,150,1849,77670,0,533,77137,900,76237,1.1668,6

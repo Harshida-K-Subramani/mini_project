@@ -1,0 +1,4 @@
+split,patients,septic_patients,non_septic_patients,records,positive_records,negative_records,positive_rate_pct
+Train,1399,105,1294,54190,630,53560,1.1626
+Validation,300,23,277,11194,138,11056,1.2328
+Test,300,22,278,11753,132,11621,1.1231

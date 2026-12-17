@@ -1,0 +1,5 @@
+Model,Features,Threshold,Accuracy,Precision,Recall (Sensitivity),Specificity,F1-Score,F2-Score,ROC-AUC,TN,FP,FN,TP,Confusion Matrix,Test Inference Time (s),Avg Inference (ms/record)
+Logistic Regression,40,0.75,0.9429,0.0424,0.1894,0.9515,0.0693,0.1119,0.6768,11057,564,107,25,"[[11057, 564], [107, 25]]",0.0271,0.0023
+Decision Tree,40,0.88,0.9261,0.075,0.4924,0.931,0.1301,0.233,0.7124,10819,802,67,65,"[[10819, 802], [67, 65]]",0.0115,0.001
+Random Forest (All Features),40,0.12,0.8744,0.0391,0.4318,0.8794,0.0717,0.1435,0.8059,10220,1401,75,57,"[[10220, 1401], [75, 57]]",0.4693,0.0399
+GWO + Random Forest,11,0.51,0.8428,0.0327,0.4545,0.8473,0.061,0.127,0.7198,9846,1775,72,60,"[[9846, 1775], [72, 60]]",4.6728,0.3976
